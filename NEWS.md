@@ -11,6 +11,7 @@ for human readability.
 
 - The `HyperbolicSainteMarieEquations1D` were added for different types of bathymetry ([#288]).
 - Add linear dispersion relation for the `HyperbolicSerreGreenNaghdiEquations1D` ([#321]).
+- The `FornbergWhithamEquation1D` was added ([#322]).
 
 ## Changes when updating to v0.10 from v0.9.x
 

@@ -84,7 +84,8 @@ export AbstractShallowWaterEquations,
        BBMEquation1D, BBMBBMEquations1D,
        SvärdKalischEquations1D, SvaerdKalischEquations1D,
        SerreGreenNaghdiEquations1D, HyperbolicSerreGreenNaghdiEquations1D,
-       SainteMarieEquations1D, HyperbolicSainteMarieEquations1D
+       SainteMarieEquations1D, HyperbolicSainteMarieEquations1D,
+       FornbergWhithamEquation1D
 
 export LinearDispersionRelation, EulerEquations1D, wave_speed
 

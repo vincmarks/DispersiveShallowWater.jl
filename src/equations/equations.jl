@@ -538,6 +538,11 @@ See also [`bathymetry_flat`](@ref) and [`bathymetry_mild_slope`](@ref).
 """
 const bathymetry_variable = BathymetryVariable()
 
+# Fornberg-Whitham equation
+abstract type AbstractFornbergWhithamEquation1D{NDIMS, NVARS} <:
+              AbstractEquations{NDIMS, NVARS} end
+include("fornberg_whitham_1d.jl")
+
 # BBM equation
 abstract type AbstractBBMEquation{NDIMS, NVARS} <:
               AbstractEquations{NDIMS, NVARS} end

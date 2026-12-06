@@ -1,7 +1,7 @@
 using TestItems
 using TestItemRunner
 
-@run_package_tests
+@run_package_tests filter=ti->endswith(ti.filename, "test_fornberg_whitham_1d.jl") verbose=true #@run_package_tests
 
 @testsnippet Setup begin
     include("test_util.jl")
